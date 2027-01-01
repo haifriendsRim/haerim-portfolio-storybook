@@ -28,11 +28,11 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBox()});
 
 // Featured image slideshow: cross-fade, manual navigation, pause/resume.
 const slideInfo=[
+{category:'STORYBOOK / 05',title:'A New Step, Every Day',ko:'일상 속 작은 도전과 새로운 시작을 표현한 AI 일러스트레이션.',en:'An AI illustration about everyday courage and fresh beginnings.'},
 {category:'SEASONAL CAMPAIGN / 01',title:'Merry Winter Coffee',ko:'따뜻한 겨울 분위기를 담은 시즌 음료 포스터.',en:'A warm winter-themed beverage campaign concept.'},
 {category:'CAMPAIGN / 02',title:'Chuseok Big Sale',ko:'명절 시즌 프로모션을 위한 밝고 경쾌한 광고 비주얼.',en:'A playful promotional visual for the Chuseok holiday.'},
 {category:'PRODUCT VISUAL / 03',title:'Radiance in a Pure Form',ko:'투명함과 청량감을 강조한 스킨케어 제품 콘셉트.',en:'A luminous skincare visual focused on clarity and freshness.'},
-{category:'SUMMER CAMPAIGN / 04',title:'Summer Sale — A Brighter You',ko:'여름 햇살과 바다를 배경으로 한 시즌 프로모션 비주얼.',en:'A sunlit summer sale campaign visual by the sea.'},
-{category:'STORYBOOK / 05',title:'A New Step, Every Day',ko:'일상 속 작은 도전과 새로운 시작을 표현한 AI 일러스트레이션.',en:'An AI illustration about everyday courage and fresh beginnings.'}
+{category:'SUMMER CAMPAIGN / 04',title:'Summer Sale — A Brighter You',ko:'여름 햇살과 바다를 배경으로 한 시즌 프로모션 비주얼.',en:'A sunlit summer sale campaign visual by the sea.'}
 ];
 const slides=[...document.querySelectorAll('.hero-slide')],dots=[...document.querySelectorAll('.slide-dot')];
 const slideTitle=document.getElementById('slideTitle'),slideCategory=document.getElementById('slideCategory'),slideDescription=document.getElementById('slideDescription'),slideCount=document.getElementById('slideCount'),pauseSlides=document.getElementById('pauseSlides');
